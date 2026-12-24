@@ -1,0 +1,16 @@
+{
+  "weights": {
+    "cat_hungry": 1.0,
+    "cat_angry": 1.0,
+    "cat_content": 1.0,
+    "dog_alert": 1.0,
+    "dog_playful": 1.0,
+    "dog_anxious": 1.0
+  },
+  "corrections": [],
+  "stats": {
+    "total": 0,
+    "correct": 0,
+    "wrong": 0
+  }
+}
